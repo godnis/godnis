@@ -31,40 +31,8 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=pt-br
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=pt-br&hide=hack
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Pin - portalgrr
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=portalgrr&theme=tokyonight&hide_border=true&locale=pt-br
-          path: profile/pin-portalgrr.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Pin - central_pc
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=central_pc&theme=tokyonight&hide_border=true&locale=pt-br
-          path: profile/pin-central_pc.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Pin - lojaonline
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=lojaonline&theme=tokyonight&hide_border=true&locale=pt-br
-          path: profile/pin-lojaonline.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Pin - projectstarbucks
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=projectstarbucks&theme=tokyonight&hide_border=true&locale=pt-br
-          path: profile/pin-projectstarbucks.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Cobrinha das contribuições
