@@ -8,9 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vitorlucianovl"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/vitor-lucianovl"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:vitorlluciano8@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-  <a href="https://github.com/godnis"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <!-- WHATSAPP: para mostrar o badge, apague esta linha e a linha de fechamento logo abaixo dele
   <a href="https://wa.me/5561992285678"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   -->
@@ -87,7 +86,7 @@
   </tr>
 </table>
 
-<p align="center"><b>Quer ver algum funcionando?</b> <a href="https://www.linkedin.com/in/vitorlucianovl">Peça uma demonstração</a> 🚀</p>
+<p align="center"><b>Quer ver algum funcionando?</b> <a href="https://www.linkedin.com/in/vitor-lucianovl">Peça uma demonstração</a> 🚀</p>
 
 ## 🛠️ Tech Stack
 
@@ -148,7 +147,7 @@
 ## 📫 Vamos conversar?
 
 Tem um negócio e quer um **sistema sob medida** para vender mais e organizar a operação?
-Me chama no [**LinkedIn**](https://www.linkedin.com/in/vitorlucianovl) ou no [**e-mail**](mailto:vitorlluciano8@gmail.com) e vamos tirar sua ideia do papel. 🚀
+Me chama no [**LinkedIn**](https://www.linkedin.com/in/vitor-lucianovl) ou no [**e-mail**](mailto:vitorlluciano8@gmail.com) e vamos tirar sua ideia do papel. 🚀
 
 <!-- Rodapé -->
 <p align="center">
