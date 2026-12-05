@@ -45,16 +45,56 @@
 | **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,mysql" alt="Backend" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js" alt="Frontend" /> |
 | **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Ferramentas" /> |
-| **IA** | <img src="https://img.shields.io/badge/Intelig%C3%AAncia_Artificial-412991?style=for-the-badge&logo=openai&logoColor=white" alt="IA" /> |
+| **IA** | <img src="https://img.shields.io/badge/Intelig%C3%AAncia_Artificial-412991?style=for-the-badge" alt="IA" /> |
 
 ## 📌 Projetos em destaque
 
-<p align="center">
-  <a href="https://github.com/godnis/portalgrr"><img src="./profile/pin-portalgrr.svg" alt="portalgrr" /></a>
-  <a href="https://github.com/godnis/central_pc"><img src="./profile/pin-central_pc.svg" alt="central_pc" /></a>
-  <a href="https://github.com/godnis/lojaonline"><img src="./profile/pin-lojaonline.svg" alt="lojaonline" /></a>
-  <a href="https://github.com/godnis/projectstarbucks"><img src="./profile/pin-projectstarbucks.svg" alt="projectstarbucks" /></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 Fábrica de Vídeos</h3>
+      <p>Plataforma que automatiza a produção de vídeos com IA: roteiros com checagem de fatos, aprovação com consentimento registrado e trilha de auditoria pronta para a LGPD.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/IA_Generativa-412991?style=flat-square" alt="IA Generativa" />
+      </p>
+      <sub>🔒 Código privado · Demonstração sob demanda</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>👁️ Oculus Creatoris</h3>
+      <p>Aplicação web moderna com interface construída em componentes reutilizáveis, focada em performance e experiência do usuário.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      </p>
+      <sub>🔒 Código privado · Demonstração sob demanda</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📋 SIP</h3>
+      <p>Sistema web sob medida para gestão de processos internos, com controle de acesso e relatórios.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      </p>
+      <sub>🔒 Código privado · Demonstração sob demanda</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ OPNsense Manager</h3>
+      <p>Painel em Laravel integrado à API do firewall OPNsense para gerenciar regras, rede e segurança de forma visual, sem precisar do terminal.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+        <img src="https://img.shields.io/badge/OPNsense-D94F00?style=flat-square&logo=opnsense&logoColor=white" alt="OPNsense" />
+      </p>
+      <sub>🔒 Código privado · Demonstração sob demanda</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><b>Quer ver algum funcionando?</b> <a href="mailto:vitorlluciano8@gmail.com">Peça uma demonstração</a> 🚀</p>
 
 ## 📈 Estatísticas
 
