@@ -183,16 +183,6 @@
           fill="#e34c26"
         />
       
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="249.99000000000004"
-          y="0"
-          width="10"
-          height="8"
-          fill="#878787"
-        />
-      
       
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)"><g transform="translate(0, 0)">
@@ -228,13 +218,6 @@
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         HTML 0.17%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#878787" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Hack 0.00%
       </text>
     </g>
   </g></g>
