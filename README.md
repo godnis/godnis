@@ -100,30 +100,7 @@
 | **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" /> |
 | **Dados e Processos** | <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI" /> <img src="https://img.shields.io/badge/Excel_Avan%C3%A7ado-217346?style=for-the-badge" alt="Excel Avançado" /> <img src="https://img.shields.io/badge/Bizagi-0067B1?style=for-the-badge" alt="Bizagi" /> <img src="https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Scrum" /> <img src="https://img.shields.io/badge/Kanban-0052CC?style=for-the-badge" alt="Kanban" /> |
 | **Marketing** | <img src="https://img.shields.io/badge/Meta_Ads-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads" /> <img src="https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads" /> |
-| **IA** | <img src="https://img.shields.io/badge/IA_Generativa-412991?style=for-the-badge" alt="IA Generativa" /> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" /> |
-
-## 💼 Experiência
-
-**Assistente de Suporte de TI** · Comunhão Espírita de Brasília (CEsB)
-<br><sub>jun 2026 – atual</sub>
-
-- Desenvolvimento e manutenção de sistemas em **PHP** e **Java (Spring Boot)**, com **Bootstrap** e **AJAX**
-- Front-end com **Angular + TypeScript** e ambientes de aplicação com **Docker**
-- Administração de bancos **SQL, PostgreSQL e MariaDB**
-- Gestão de **redes, servidores, VMs** e firewalls **pfSense / OPNsense**
-- Modelagem e automação de processos no **Bizagi**
-- Suporte técnico a usuários: atendimento, diagnóstico e resolução de problemas
-
-**Jovem Aprendiz – Garantia, Controladoria e Finanças** · Brasal Veículos
-<br><sub>2020 – 2022</sub>
-
-- Rotinas de garantia, controladoria e financeiro com o ERP **Linx Apollo/Bravos**
-- Essa base de negócio hoje orienta os sistemas de gestão que desenvolvo
-
-## 🎓 Formação
-
-**Tecnólogo em Análise e Desenvolvimento de Sistemas** · Faculdade Senac DF
-<br><sub>mar 2024 – dez 2025 · Concluído ✅</sub>
+| **IA** | <img src="https://img.shields.io/badge/IA_Generativa-412991?style=for-the-badge" alt="IA Generativa" />
 
 <details>
 <summary><b>📜 Certificados (11)</b></summary>
